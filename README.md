@@ -84,7 +84,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 | [`ngay-22/`](ngay-22/) | Bài làm của bạn: **mục 2–6** theo đúng khung bài nộp, cộng AI log |
 | [`docs/`](docs/) | Hướng dẫn từng bước |
 | [`scripts/`](scripts/) | Script tự kiểm `kiem_nop_bai.py` |
-| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm và cách chấm · cách nộp · điểm tự kiểm từng chặng |
+| [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) · [RULES.md](RULES.md) | Thang 100 điểm và cách chấm · cách nộp · điểm tự kiểm từng chặng · quy định |
 
 ## 1. Thông tin đầu bài
 
@@ -100,3 +100,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 | 4. Case study 2 | [`ngay-22/4-case-2.md`](ngay-22/4-case-2.md) |
 | 5. Case study 3 (nếu có) | [`ngay-22/5-case-3.md`](ngay-22/5-case-3.md) |
 | 6. Bảng tổng hợp ngắn của cả bàn | [`ngay-22/6-bang-tong-hop-ban.md`](ngay-22/6-bang-tong-hop-ban.md) |
+
+## Góp ý bài lab (30 giây)
+
+Chia sẻ phần hướng dẫn còn khó hiểu qua [form góp ý K5](https://docs.google.com/forms/d/e/1FAIpQLSd8Mh7YkGEn-hnaePgbli4KqJ8-rkzCrFOIjr3YyCcrDs1UHA/viewform), chọn **Track 1**, rồi chọn **L3 · Day22**.
